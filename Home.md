@@ -1,5 +1,5 @@
 ### Updates
-2016-03-14 [Added March 14 CDM Forum materials]((https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
+2016-03-14 [Added March 14 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
 
 ### Pages in this wiki:
 **[CDM forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)**
