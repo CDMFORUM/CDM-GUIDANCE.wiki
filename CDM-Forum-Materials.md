@@ -1,4 +1,4 @@
-###CDM Forum on Monday, March 14, 2016
+###CDM Forum on March 14, 2016
 
 Hosted by Mike Hogarth, MD, FACP, FACMI, and Daniella Meeker, PhD  
 Facilitated by Shelley Rusincovitch and Michelle Smerek
