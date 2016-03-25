@@ -11,6 +11,7 @@
 
 **Assessment of Factors and Approaches to Mapping Laboratory Results in PCORnet**  
 [Link to abstract](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-01-07b.AMIA-CRI.2016.CDM.v3.0.abstract.pdf)  
+[Link to slides](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-03-23%20PCORnetLabMappingCRI_2016_FINAL.pdf)
 
 **Iterative Design and Modeling for the PCORnet Common Data Model v3.0**  
 [Link to abstract] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-01-07b.AMIA-CRI.2016.CDM.v3.0.abstract.pdf)  
