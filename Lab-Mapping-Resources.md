@@ -7,3 +7,5 @@ Mayo Clinic mapping site: [Link to webpage](http://www.mayomedicallaboratories.c
 Quest Diagnostics mapping site: [Link to webpage](http://www.questdiagnostics.com/testcenter/TestDetail.action?tabName=OrderingInfo&ntc=8293)
 
 Lab Corp-LOINC map (choose "LOINC mapping" from the menu on the left): [Link to webpage](https://www.labcorp.com/wps/portal/provider/testmenu)
+
+Lab results Reference Table 1, v2 (draft): 
