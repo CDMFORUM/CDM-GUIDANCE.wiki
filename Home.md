@@ -1,5 +1,5 @@
 ### Most recent updates
-* 2016-0-18 [Added lab results Reference Table, v2] (https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Abstracts)
+* 2016-0-18 [Added lab results Reference Table, v2] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-Apr-11_PCORnet%20Lab%20Common%20Measures_LOINC_FORMATTED.pdf)
 * 2016-03-23 [Added lab mappings presentation for AMIA 2016 Joint Summits] (https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Abstracts)
 * 2016-03-23 [Added CDM presentation for AMIA 2016 Joint Summits] (https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Abstracts)
 * 2016-03-22 [Added older CDM Forum materials and links from June 2015 through January 2016](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
