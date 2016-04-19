@@ -17,3 +17,6 @@ Public responses informed by our experiences, such as comments on the ONC Intero
 
 **[Lab mapping resources](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/Lab-Mapping-Resources)**
 Materials and links curated for PCORnet lab mapping implementation purposes
+
+### Where to find the Common Data Model (CDM) specification
+The CDM specification is hosted at [http://www.pcornet.org/pcornet-common-data-model/] (http://www.pcornet.org/pcornet-common-data-model/)
