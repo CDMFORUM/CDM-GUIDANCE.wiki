@@ -1,5 +1,18 @@
 [Note: Forums are listed in reverse chronology, with most recent first]
 
+###2016-04-19 CDM Forum
+Hosted by Abel Kho, MD
+Facilitated by Shelley Rusincovitch and Michelle Smerek
+
+* Welcome and announcements
+* Review of the GitHub CDM issue tracker and errata
+* Recent work with the lab result reference table
+* Discussion of the CONDITION table and “PCORnet-defined cohort algorithm” category
+* Wrap up
+
+[Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-04-19%20CDM%20forum%20slides.pdf)  
+[Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAc3eR)
+
 ###2016-03-14 CDM Forum
 Hosted by Mike Hogarth, MD, FACP, FACMI, and Daniella Meeker, PhD  
 Facilitated by Shelley Rusincovitch and Michelle Smerek
