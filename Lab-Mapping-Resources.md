@@ -1,6 +1,6 @@
 Following are resources that may be helpful to data partners engaged in mapping lab result data from local data sources to the PCORnet CDM.
 
-Lab result reference table: [Link]https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-Apr-11_PCORnet%20Lab%20Common%20Measures_LOINC_FORMATTED.pdf
+Lab result reference table: [Link])https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-Apr-11_PCORnet%20Lab%20Common%20Measures_LOINC_FORMATTED.pdf)
 
 pSCANNER lab mapping process: [Link to document](CDM-GUIDANCE/MapToLOINC_pSCANNERnotes.docx)
 
