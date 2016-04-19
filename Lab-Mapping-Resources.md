@@ -2,7 +2,7 @@ Following are resources that may be helpful to data partners engaged in mapping 
 
 Lab result reference table: [Link](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-Apr-11_PCORnet%20Lab%20Common%20Measures_LOINC_FORMATTED.pdf)
 
-pSCANNER lab mapping process: [Link to document](CDM-GUIDANCE/MapToLOINC_pSCANNERnotes.docx)
+pSCANNER lab mapping process: [Link to document](CDM-GUIDANCE/MapToLOINC_pSCANNERnotes.pdf)
 
 Mayo Clinic mapping site: [Link to webpage](http://www.mayomedicallaboratories.com/test-catalog/Fees+and+Coding/89652)
 
