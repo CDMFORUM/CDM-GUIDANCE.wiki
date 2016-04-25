@@ -4,4 +4,4 @@ Response to the draft version of the [2015 Interoperability Standards Advisory: 
 
 Response to the [2016 Interoperability Standards Advisory: Best Available Standards and Implementation Specifications](https://www.healthit.gov/standards-advisory/2016), released by the Office of the National Coordinator (ONC). Response submitted on April 24, 2016: 
 * [Patient-Reported Outcomes response](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-04-24%20PROs%20response%20to%20ONC%20Standards%20Advisory%20-%20SUBMITTED.pdf)
-* Condition response
+* [Condition response](CDM-GUIDANCE/2016-04-20 CONDITION IG response to ONC Standards Advisory_submitted.pdf)
