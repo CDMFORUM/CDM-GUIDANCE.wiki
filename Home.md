@@ -1,5 +1,5 @@
 ### Most recent updates
-* 2016-04-24 [Added ONC public response for 2016 Standards Advisory](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Public-Reponses)
+* 2016-04-24 [Added ONC public responses for 2016 Standards Advisory](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Public-Reponses)
 * 2016-04-19 [Added April 19 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
 * 2016-04-18 [Added lab results Reference Table, v2] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-Apr-11_PCORnet%20Lab%20Common%20Measures_LOINC_FORMATTED.pdf)
 * 2016-03-23 [Added lab mappings presentation for AMIA 2016 Joint Summits] (https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Abstracts)
