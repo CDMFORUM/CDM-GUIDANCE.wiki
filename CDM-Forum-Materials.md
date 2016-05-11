@@ -1,5 +1,17 @@
 [Note: Forums are listed in reverse chronology, with most recent first]
 
+###2016-05-11 CDM Forum
+Hosted by Michael Matheny, MD, MS, MPH
+Facilitated by Shelley Rusincovitch and Michelle Smerek
+
+* Welcome, announcements, and brief review of issue tracker
+* Source control
+* Repository Resources
+* Wrap up
+
+[Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-05-11b%20PCORnet%20CDM%20Forum%20v2.pdf)  
+[Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAdJMO)
+
 ###2016-04-19 CDM Forum
 Hosted by Abel Kho, MD
 Facilitated by Shelley Rusincovitch and Michelle Smerek
