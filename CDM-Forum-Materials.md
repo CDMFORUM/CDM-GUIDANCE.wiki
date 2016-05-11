@@ -1,7 +1,7 @@
 [Note: Forums are listed in reverse chronology, with most recent first]
 
 ###2016-05-11 CDM Forum
-Hosted by Michael Matheny, MD, MS, MPH
+Hosted by Michael Matheny, MD, MS, MPH  
 Facilitated by Shelley Rusincovitch and Michelle Smerek
 
 * Welcome, announcements, and brief review of issue tracker
@@ -13,7 +13,7 @@ Facilitated by Shelley Rusincovitch and Michelle Smerek
 [Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAdJMO)
 
 ###2016-04-19 CDM Forum
-Hosted by Abel Kho, MD
+Hosted by Abel Kho, MD  
 Facilitated by Shelley Rusincovitch and Michelle Smerek
 
 * Welcome and announcements
