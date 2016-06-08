@@ -1,4 +1,6 @@
 ### Most recent updates
+* 2016-06-08 [Added June 8 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
+* 2016-06-01 [Updated lab mappings resources with updated reference table](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/Lab-Mapping-Resources)
 * 2016-05-11 [Added May 11 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
 * 2016-04-24 [Added ONC public responses for 2016 Standards Advisory](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Public-Reponses)
 * 2016-04-19 [Added April 19 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
