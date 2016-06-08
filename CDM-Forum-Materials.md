@@ -1,5 +1,18 @@
 [Note: Forums are listed in reverse chronology, with most recent first]
 
+###2016-06-08 CDM Forum
+Hosted by Keith Marsolo, PhD   
+Facilitated by Shelley Rusincovitch and Michelle Smerek
+
+* Welcome, announcements, and brief review of issue tracker
+* Implementation issues identified through data characterization
+* Exploratory analysis of variation in procedure data
+* Read-only database accounts
+* Wrap up
+
+[Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-06-08b%20PCORnet%20CDM%20Forum.pdf)  
+[Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAde5K)
+
 ###2016-05-11 CDM Forum
 Hosted by Michael Matheny, MD, MS, MPH  
 Facilitated by Shelley Rusincovitch and Michelle Smerek
