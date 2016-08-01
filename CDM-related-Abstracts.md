@@ -17,4 +17,8 @@
 [Link to abstract] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-01-07b.AMIA-CRI.2016.CDM.v3.0.abstract.pdf)  
 [Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-03-23%20AMIA-CRI%20PCORnet%20CDM%20podium.pdf)
 
+###[DIA 2016] (http://www.diaglobal.org/flagship/dia-2016)
+
+**Transforming Health Care Data for Clinical Research: Strategy and Experiences from the PCORnet Common Data Model**  
+[Link to slides on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/aQAAAAACw56S) 
 
