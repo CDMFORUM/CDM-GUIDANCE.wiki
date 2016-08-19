@@ -1,5 +1,19 @@
 [Note: Forums are listed in reverse chronology, with most recent first]
 
+###2016-08-19 CDM Forum
+Hosted by Keith Marsolo, PhD   
+Facilitated by Shelley Rusincovitch and Michelle Smerek
+
+Welcome, announcements, and brief review of issue tracker
+Challenges in PX_TYPE assignments
+Fixing PX Type issues in OneFlorida
+PCORnet CDM v3.1 development
+Data Committee CDM survey
+Wrap up
+
+[Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-08-19%20PCORnet%20CDM%20Forum%20slides%20for%20GitHub.pdf)  
+[Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAeax5)
+
 ###2016-06-08 CDM Forum
 Hosted by Keith Marsolo, PhD   
 Facilitated by Shelley Rusincovitch and Michelle Smerek
