@@ -4,12 +4,12 @@
 Hosted by Keith Marsolo, PhD   
 Facilitated by Shelley Rusincovitch and Michelle Smerek
 
-Welcome, announcements, and brief review of issue tracker
-Challenges in PX_TYPE assignments
-Fixing PX Type issues in OneFlorida
-PCORnet CDM v3.1 development
-Data Committee CDM survey
-Wrap up
+* Welcome, announcements, and brief review of issue tracker
+* Challenges in PX_TYPE assignments
+* Fixing PX Type issues in OneFlorida
+* PCORnet CDM v3.1 development
+* Data Committee CDM survey
+* Wrap up
 
 [Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-08-19%20PCORnet%20CDM%20Forum%20slides.pdf)  
 [Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAeax5)
