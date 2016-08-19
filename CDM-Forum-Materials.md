@@ -11,7 +11,7 @@ PCORnet CDM v3.1 development
 Data Committee CDM survey
 Wrap up
 
-[Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-08-19%20PCORnet%20CDM%20Forum%20slides%20for%20GitHub.pdf)  
+[Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-08-19%20PCORnet%20CDM%20Forum%20slides.pdf)  
 [Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAeax5)
 
 ###2016-06-08 CDM Forum
