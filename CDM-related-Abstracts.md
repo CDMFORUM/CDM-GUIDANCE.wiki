@@ -24,5 +24,5 @@
 
 ###[Academy Health Concordium 2016] (http://concordium.academyhealth.org/home)
 [Link to abstract](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016%20LabRefTable_Concordium_Submitted.pdf)  
-[Link to poster](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-03-23%20PCORnetLabMappingCRI_2016_FINAL.pdf)
+[Link to poster](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016_Concordium_LabRefTable%20poster.pdf)
 
