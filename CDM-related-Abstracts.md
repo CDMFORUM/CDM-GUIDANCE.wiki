@@ -23,6 +23,6 @@
 [Link to slides on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/aQAAAAACw56S)
 
 ###[Academy Health Concordium 2016] (http://concordium.academyhealth.org/home)
-[Link to abstract](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-01-07b.AMIA-CRI.2016.CDM.v3.0.abstract.pdf)  
+[Link to abstract](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016%20LabRefTable_Concordium_Submitted.pdf)  
 [Link to poster](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-03-23%20PCORnetLabMappingCRI_2016_FINAL.pdf)
 
