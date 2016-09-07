@@ -28,3 +28,5 @@
 [Link to abstract](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016%20LabRefTable_Concordium_Submitted.pdf)  
 [Link to poster](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016_Concordium_LabRefTable%20poster.pdf)
 
+**Practices of Engagement in Developing and Implementing the PCORnet Common Data Model**
+[Link to poster](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-09-07%20Concordium%20CDM%20engagement%20poster.pdf)
