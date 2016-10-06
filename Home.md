@@ -1,10 +1,9 @@
 ### Most recent updates
+* 2016-10-05 [Added October 5 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
 * 2016-09-08 [Added AcademyHealth Concordium posters](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Abstracts)
 * 2016-06-08 [Added August 19 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
 * 2016-06-08 [Added June 8 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
 * 2016-06-01 [Updated lab mappings resources with updated reference table](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/Lab-Mapping-Resources)
-* 2016-05-11 [Added May 11 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
-* 2016-04-24 [Added ONC public responses for 2016 Standards Advisory](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Public-Reponses)
 
 ### Pages in this wiki:
 **[CDM forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)**
