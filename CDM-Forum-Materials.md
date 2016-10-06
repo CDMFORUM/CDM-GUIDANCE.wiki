@@ -1,5 +1,20 @@
 [Note: Forums are listed in reverse chronology, with most recent first]
 
+###2016-10-05 CDM Forum
+Hosted by Keith Marsolo, PhD   
+Facilitated by Shelley Rusincovitch and Michelle Smerek
+
+* Welcome, announcements, and brief review of issue tracker
+* PCORnet at AcademyHealth Concordium
+* Considering observation stays
+* Data Committee CDM survey
+* v3.1 interest group
+* v3.1 draft specification
+* Wrap up
+
+[Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-10-05%20PCORnet%20CDM%20Forum%20slides.pdf)  
+[Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAe8un)
+
 ###2016-08-19 CDM Forum
 Hosted by Keith Marsolo, PhD   
 Facilitated by Shelley Rusincovitch and Michelle Smerek
