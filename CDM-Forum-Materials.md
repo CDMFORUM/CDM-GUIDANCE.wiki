@@ -15,6 +15,8 @@ Facilitated by Shelley Rusincovitch and Michelle Smerek
 [Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-10-05%20PCORnet%20CDM%20Forum%20slides.pdf)  
 [Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAe8un)
 
+**(In September, the CDM Forum v3.1 Interest Group held 2 sessions in lieu of the full CDM Forum)**
+
 ###2016-08-19 CDM Forum
 Hosted by Keith Marsolo, PhD   
 Facilitated by Shelley Rusincovitch and Michelle Smerek
