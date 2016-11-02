@@ -1,5 +1,19 @@
 [Note: Forums are listed in reverse chronology, with most recent first]
 
+###2016-11-02 CDM Forum: Common Data Model v3.1 Stakeholder Meeting
+Hosted by Keith Marsolo, PhD   
+Facilitated by Shelley Rusincovitch and Michelle Smerek
+
+* Announcements
+* v3.1 Development Process
+* v3.1 Feedback Cycle
+* v3.1 Release Planning
+* PCORnet Innovations Survey
+* Wrap up/Next Steps
+
+[Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-11-01%20PCORnet%20CDM%20Forum%20slides.pdf)  
+[Link to recording and other materials on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/ZgAAAAAAfJPX)
+
 ###2016-10-05 CDM Forum
 Hosted by Keith Marsolo, PhD   
 Facilitated by Shelley Rusincovitch and Michelle Smerek
