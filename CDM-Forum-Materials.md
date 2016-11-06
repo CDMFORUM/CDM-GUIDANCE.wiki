@@ -1,4 +1,4 @@
-[Note: Forums are listed in reverse chronology, with most recent first]
+_Forums are listed in reverse chronology with most recent first_
 
 ###2016-11-02 CDM Forum: Common Data Model v3.1 Stakeholder Meeting
 Hosted by Keith Marsolo, PhD   
