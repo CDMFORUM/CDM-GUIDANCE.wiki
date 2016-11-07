@@ -1,4 +1,5 @@
 ### Most recent updates
+* 2016-11-02 [Added November 2 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
 * 2016-10-05 [Added October 5 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
 * 2016-09-08 [Added AcademyHealth Concordium posters](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-related-Abstracts)
 * 2016-06-08 [Added August 19 CDM Forum materials](https://github.com/CDMFORUM/CDM-GUIDANCE/wiki/CDM-Forum-Materials)
