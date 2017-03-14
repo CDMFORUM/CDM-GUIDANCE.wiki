@@ -1,6 +1,6 @@
 Following are resources that may be helpful to data partners engaged in mapping lab result data from local data sources to the PCORnet CDM.
 
-Lab result reference table: **The reference table has been deprecated, as of March 14, 2017.**
+Lab result reference table: **Per discussion in the Data Characterization & Implementation Forum (March 6, 2017), the Lab Reference table has been deprecated.**
 
 pSCANNER lab mapping process: [Link to document](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/MapToLOINC_pSCANNERnotes.pdf)
 
