@@ -9,7 +9,7 @@
 [Link to abstract](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2015-01-08b.AMIA-CRI.2015.data.domains.abstract.pdf)  
 [Link to poster](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2015-03-20.AMIA-CRI.2015.data.domains.poster.pdf)
 
-###[AMIA Joint Summits 2016] (https://www.amia.org/jointsummits2016)
+[AMIA Joint Summits 2016] (https://www.amia.org/jointsummits2016)
 
 **Assessment of Factors and Approaches to Mapping Laboratory Results in PCORnet**  
 [Link to abstract](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-01-07%20PCORnetLabMappingCRI_2016_FINAL_REVISED.pdf)  
@@ -19,12 +19,12 @@
 [Link to abstract] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-01-07b.AMIA-CRI.2016.CDM.v3.0.abstract.pdf)  
 [Link to slides] (https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016-03-23%20AMIA-CRI%20PCORnet%20CDM%20podium.pdf)
 
-###[DIA 2016] (http://www.diaglobal.org/flagship/dia-2016)
+[DIA 2016] (http://www.diaglobal.org/flagship/dia-2016)
 
 **Transforming Health Care Data for Clinical Research: Strategy and Experiences from the PCORnet Common Data Model**  
 [Link to slides on iMeetCentral (login required)] (https://pcornet.imeetcentral.com/p/aQAAAAACw56S)
 
-###[Academy Health Concordium 2016] (http://concordium.academyhealth.org/home)
+[Academy Health Concordium 2016] (http://concordium.academyhealth.org/home)
 
 **Representing a Lab Result –Developing a LOINC Reference Table for a Distributed Research Network**  
 [Link to abstract](https://github.com/CDMFORUM/CDM-GUIDANCE/blob/master/2016%20LabRefTable_Concordium_Submitted.pdf)  
