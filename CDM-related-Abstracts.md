@@ -1,4 +1,4 @@
-**The documents listed here are historical in nature.  Please see the current PCORnet Common Data Model documentation located here: http://pcornet.org/pcornet-common-data-model/**
+****The documents listed here are historical in nature.  Please see the current PCORnet Common Data Model documentation located here: http://pcornet.org/pcornet-common-data-model/****
 
 ###[AMIA Joint Summits 2015] (https://www.amia.org/jointsummits2015)
 **Development of a National Distributed Research Network Data Infrastructure: Design of the PCORnet Common Data Model**  
