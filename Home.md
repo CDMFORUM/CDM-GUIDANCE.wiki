@@ -20,4 +20,4 @@ Public responses informed by our experiences, such as comments on the ONC Intero
 Materials and links curated for PCORnet lab mapping implementation purposes
 
 ### Where to find the Common Data Model (CDM) specification
-The CDM specification is hosted at [http://www.pcornet.org/] (http://www.pcornet.org/) 
+The CDM specification is hosted at http://www.pcornet.org/ (scroll to the bottom of the page)
